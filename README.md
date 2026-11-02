@@ -1,4 +1,4 @@
-## Hey there 👋 🎃🎃🎃
+## Hi there 👋
 
 <!--[My Discord](https://discord-readme-badge.vercel.app/api?id=1042537653800796230)!-->
 
@@ -9,6 +9,8 @@ I’m currently working on CaffeineTTY, a terminal written in Java (go check it 
 I'm a big fan of Java and neovim. (I'm also a big fan of self-hosting too)
 
 also I use arch, btw (pssst... [arch is the best](https://wiki.archlinux.org/title/Arch_is_the_best))
+
+I don't use AI for code either, because its a slop machine
 
 <!--
 **HumbleSeer42/HumbleSeer42** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
