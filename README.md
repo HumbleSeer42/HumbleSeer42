@@ -6,7 +6,9 @@ I'm Humble
 
 I’m currently working on CaffeineTTY, a terminal written in Java (go check it out).
 
-I'm a big fan of Java and neovim. (I'm also a big fan of self-hosting too)
+I'm also working on various projects at C What We Do, which are in C.
+
+I'm a big fan of Java, C, C++, Lua, and Neovim. (I'm also a big fan of self-hosting too)
 
 also I use arch, btw (pssst... [arch is the best](https://wiki.archlinux.org/title/Arch_is_the_best))
 
