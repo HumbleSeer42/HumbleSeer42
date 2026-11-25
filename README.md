@@ -12,6 +12,8 @@ also I use arch, btw (pssst... [arch is the best](https://wiki.archlinux.org/tit
 
 I don't use AI for code either, because its a slop machine
 
+~~Rewrite it in Rust~~ Rewrite it in C!!!!!
+
 <!--
 **HumbleSeer42/HumbleSeer42** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
