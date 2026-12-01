@@ -6,7 +6,7 @@ I'm Humble
 
 I’m currently working on CaffeineTTY, a terminal written in Java (go check it out).
 
-I'm also working on various projects at C What We Do, which are in C.
+I'm also working on various projects at C What We Do, which are in C. (Hint, I also do C++ too, btw, because C and C++: the equal mix.)
 
 I'm a big fan of Java, C, C++, Lua, and Neovim. (I'm also a big fan of self-hosting too)
 
@@ -29,4 +29,6 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
+
+🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎🦎
 -->
