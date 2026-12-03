@@ -16,6 +16,8 @@ I don't use AI for code either, because its a slop machine
 
 ~~Rewrite it in Rust~~ Rewrite it in C!!!!!
 
+I'll be renaming myself to humble42 sometime soon
+
 <!--
 **HumbleSeer42/HumbleSeer42** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
