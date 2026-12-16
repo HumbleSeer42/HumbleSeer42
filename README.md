@@ -20,8 +20,8 @@ I'll be renaming myself to humble42 sometime soon
 
 I like cats too. meow :3
 
-![Lizard Party!](https://raw.githubusercontent.com/HumbleSeer42/HumbleSeer42/refs/heads/main/lizardparty.gif)
-![Lizard Yawn](https://raw.githubusercontent.com/HumbleSeer42/HumbleSeer42/refs/heads/main/geckoyawn.gif)
+<!--![Lizard Party!](https://raw.githubusercontent.com/HumbleSeer42/HumbleSeer42/refs/heads/main/lizardparty.gif)
+![Lizard Yawn](https://raw.githubusercontent.com/HumbleSeer42/HumbleSeer42/refs/heads/main/geckoyawn.gif)-->
 
 <!--
 **HumbleSeer42/HumbleSeer42** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
